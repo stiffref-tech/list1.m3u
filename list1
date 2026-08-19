@@ -325,7 +325,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
 https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="QVC.it" tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_713247d4b14b.jpg" group-title="Nazionali",QVC
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1 tvg-name="Padre Pio TV" group-title="Nazionali",Padre Pio TV
+#EXTINF:-1 tvg-name="Padre Pio TV" group-title="Puglia",Padre Pio TV
 https://ppiotv.fluid.stream/PadrePioTV/livestream/chunklist_w1008176922.m3u8
 #EXTINF:-1 tvg-name="TeleRama" group-title="Puglia",TeleRama
 https://str03.fluid.stream/TeleRama/livestream/chunklist_w876853909.m3u8
