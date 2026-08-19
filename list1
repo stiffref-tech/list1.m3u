@@ -328,8 +328,8 @@ https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 #EXTINF:-1 tvg-name="Padre Pio TV" group-title="Nazionali",Padre Pio TV
 https://ppiotv.fluid.stream/PadrePioTV/livestream/chunklist_w1008176922.m3u8
 #EXTINF:-1 tvg-name="Telenorba" group-title="Puglia",Telenorba
-https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8
-#EXTINF:-1 tvg-name="TG Norba 24" group-title="Puglia",TG Norba 24
 http://37.48.83.34:80/tgnorba_24/tgnorba_24_source.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="TG Norba 24" group-title="Puglia",TG Norba 24
+https://stream6.xdevel.com/video0s976570-1326/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Tele Foggia" group-title="Puglia",Tele Foggia
 https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/chunklist_w505383398.m3u8
