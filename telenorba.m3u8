@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Italiano",LANGUAGE="it",DEFAULT=YES,AUTOSELECT=YES,URI="https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/media-audio-stream-1.m3u8?start=now-1h&end=now"
+#EXT-X-STREAM-INF:BANDWIDTH=2000000,AUDIO="audio"
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/media-video-stream-1.m3u8?start=now-1h&end=now
