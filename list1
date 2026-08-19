@@ -327,8 +327,8 @@ https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 #EXTINF:-1 tvg-name="Padre Pio TV" group-title="Nazionali",Padre Pio TV
 https://ppiotv.fluid.stream/PadrePioTV/livestream/chunklist_w1008176922.m3u8
-#EXTINF:-1 tvg-name="Telenorba" group-title="Puglia",Telenorba
-http://stream2.xdevel.com/video2s976570-2303/stream/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="TeleRama" group-title="Puglia",TeleRama
+https://str03.fluid.stream/TeleRama/livestream/chunklist_w876853909.m3u8
 #EXTINF:-1 tvg-name="TG Norba 24" group-title="Puglia",TG Norba 24
 https://stream6.xdevel.com/video0s976570-1326/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Tele Foggia" group-title="Puglia",Tele Foggia
