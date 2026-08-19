@@ -333,3 +333,7 @@ https://str03.fluid.stream/TeleRama/livestream/chunklist_w876853909.m3u8
 https://stream6.xdevel.com/video0s976570-1326/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Tele Foggia" group-title="Puglia",Tele Foggia
 https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/chunklist_w505383398.m3u8
+#EXTINF:-1 tvg-name="TeleRegione" group-title="Puglia",TeleRegione
+https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/teleregione/media--video-stream-5--audio-stream-1.m3u8
+#EXTINF:-1 tvg-name="Tele Bari" group-title="Puglia",Tele Bari
+https://w1.mediastreaming.it/telebari/livestream/chunklist_w1209567128.m3u8
